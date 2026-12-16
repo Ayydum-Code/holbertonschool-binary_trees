@@ -2,7 +2,7 @@
 #include <stdlib.h>
 
 /**
- * binary_tree_root - checks if given node is a root
+ * binary_tree_is_root - checks if given node is a root
  * @node: is a pointer to the node to check
  *
  * Return: 1 if node is a root, otherwise 0
