@@ -4,7 +4,7 @@
  * binary_tree_nodes - counts the nodes of a binary tree
  * @tree: Pointer to the root node of the tree to measure
  *
- * Return: the count of leaves on the tree
+ * Return: the count of nodes on the tree
  */
 size_t binary_tree_nodes(const binary_tree_t *tree)
 {
